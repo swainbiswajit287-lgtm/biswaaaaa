@@ -1,0 +1,32 @@
+body{
+    color:darkblue;
+    background-color:aliceblue;
+}
+h2{
+    color:white;
+    background-color:darkblue;
+}
+form{
+    color:black;
+}
+hr{
+    color:red;
+}
+html{
+    background-color: darkmagenta;
+}
+input[type="reset"]{
+    background-color: red;
+    color:white;
+}
+input[type="submit"]{
+    background-color: red;
+    color:white;
+}
+p{
+    color:aliceblue;
+    background-color: blue;
+}
+select{
+    color:rgb(13, 13, 13);
+}
